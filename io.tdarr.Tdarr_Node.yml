@@ -83,8 +83,8 @@ modules:
       - install -Dm644 integration/LICENSE.md /app/share/licenses/io.tdarr.Tdarr_Node/LICENSE.md
     sources:
       - type: archive
-        url: https://storage.tdarr.io/versions/3.10.00/linux_x64/Tdarr_Node.zip
-        sha256: 65b1eb28362b094810dacf40c05d42c506d311f3bcc3f137c27672a156671746
+        url: https://storage.tdarr.io/versions/3.11.00/linux_x64/Tdarr_Node.zip
+        sha256: 51156b1df60e4c9cba897b6bbdf2995b06ce19e82907a4deec195d107a9824bf
         strip-components: 0
         dest: tdarr-node
       - type: file
@@ -92,8 +92,8 @@ modules:
         sha256: 27fb6d8ac9a6be9c43cb7596542cb47eb8df2fbe94466770cd9f107781718618
         dest: integration
       - type: file
-        url: https://raw.githubusercontent.com/HaveAGitGat/Tdarr/cdd16e75323d5a1bffd5d8c96a1273e672b0796b/flatpak/io.tdarr.Tdarr_Node.metainfo.xml
-        sha256: bad61be50f1d2a83cb33bfe0a2948d72243e1e3ca227ebe7a49231df970953e3
+        url: https://raw.githubusercontent.com/HaveAGitGat/Tdarr/799d65f0e773876653fc2f4cefe04ed58177fffe/flatpak/io.tdarr.Tdarr_Node.metainfo.xml
+        sha256: 6ca692ddc513f1b15f84c7b8d4906e56828231e8c7d8865993311bc575277b13
         dest: integration
       - type: file
         url: https://raw.githubusercontent.com/HaveAGitGat/Tdarr/2ee6e059ffe01e463d25990eb94818925c5b04f5/flatpak/io.tdarr.Tdarr_Node.png
